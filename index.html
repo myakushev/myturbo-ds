@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY TURBO - Windows 98</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=MS+Sans+Serif&display=swap">
+</head>
+<body>
+<!-- Фоновый рабочий стол -->
+<div class="desktop">
+    <!-- Иконка "Мой компьютер" / Жёсткий диск -->
+    <div class="desktop-icon">
+        <img src="assets/icons/hard-drive.png" alt="Диск C" class="icon-img">
+        <span>C:\MY TURBO</span>
+    </div>
+
+    <!-- Основное окно (папка) -->
+    <div class="main-window" id="mainWindow">
+        <!-- Синий заголовок окна -->
+        <div class="window-title-bar" id="windowTitleBar">
+            <div class="title-text">
+                <img src="assets/icons/folder.png" alt="Папка" class="title-icon">
+                <span id="windowTitle">Суть</span>
+            </div>
+            <div class="window-controls">
+                <button class="control-btn minimize">_</button>
+                <button class="control-btn maximize">□</button>
+                <button class="control-btn close">×</button>
+            </div>
+        </div>
+
+        <!-- Меню с кнопками (под заголовком) -->
+        <div class="window-menu">
+            <button class="menu-btn active" data-tab="about">Суть</button>
+            <button class="menu-btn" data-tab="shop">Киоск</button>
+            <button class="menu-btn" data-tab="games">Досуг</button>
+            <button class="menu-btn" data-tab="contact">Связь</button>
+        </div>
+
+        <!-- Содержимое окна (меняется в зависимости от вкладки) -->
+        <div class="window-content">
+            <!-- Вкладка "Суть" -->
+            <div id="about" class="tab-content active">
+                <div class="folder-icons">
+                    <div class="folder-icon" data-link="https://example.com">
+                        <img src="assets/icons/text-file.png" alt="Файл">
+                        <span>readme.txt</span>
+                    </div>
+                    <!-- Добавьте другие иконки папок/файлов -->
+                </div>
+            </div>
+
+            <!-- Вкладка "Киоск" -->
+            <div id="shop" class="tab-content">
+                <h2>Товары</h2>
+                <div class="shop-items">
+                    <div class="product-card">
+                        <h3>Товар 1</h3>
+                        <p>Описание товара...</p>
+                        <button class="win98-btn">Купить</button>
+                    </div>
+                    <!-- Другие товары -->
+                </div>
+            </div>
+
+            <!-- Вкладка "Досуг" -->
+            <div id="games" class="tab-content">
+                <h2>Игры</h2>
+                <!-- Вставьте вашу готовую игру здесь -->
+                <div id="game-container">
+                    <!-- Ваш код игры -->
+                    <p>Игра загружается...</p>
+                </div>
+            </div>
+
+            <!-- Вкладка "Связь" -->
+            <div id="contact" class="tab-content">
+                <h2>Обратная связь</h2>
+                <form class="win98-form">
+                    <input type="text" placeholder="Ваше имя" class="win98-input">
+                    <input type="email" placeholder="E-mail" class="win98-input">
+                    <textarea placeholder="Сообщение" class="win98-textarea" rows="4"></textarea>
+                    <button type="submit" class="win98-btn">Отправить</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Статус бар внизу окна -->
+        <div class="window-status-bar">
+            <div class="status-left">
+                <img src="assets/icons/logo-small.png" alt="Лого" class="small-logo">
+                <span>© 2023 MY TURBO. Все права защищены.</span>
+            </div>
+            <div class="status-right">
+                <div class="resize-handle"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Перетаскиваемое текстовое окно -->
+    <div class="draggable-window" id="draggableWindow">
+        <div class="window-title-bar" id="dragTitleBar">
+            <div class="title-text">
+                <img src="assets/icons/text-file.png" alt="Текстовый файл">
+                <span>readme.txt</span>
+            </div>
+            <div class="window-controls">
+                <button class="control-btn close" id="closeDraggable">×</button>
+            </div>
+        </div>
+        <div class="draggable-content">
+            <p>Добро пожаловать на сайт MY TURBO!</p>
+            <p>Это текстовый файл. Его можно перетаскивать.</p>
+            <p>Дважды щелкните по иконке на рабочем столе, чтобы открыть этот файл.</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
